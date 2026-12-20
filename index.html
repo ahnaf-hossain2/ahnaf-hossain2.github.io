@@ -1,728 +1,510 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <title>Ahnaf Hossain Portfolio</title>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>MD Ahnaf Hossain | Portfolio</title>
+  <meta name="description" content="MD Ahnaf Hossain, a Computer Science and Engineering student and junior data analyst from Dhaka, Bangladesh.">
+  <meta name="theme-color" content="#0d1026">
+  <meta property="og:title" content="MD Ahnaf Hossain | Portfolio">
+  <meta property="og:description" content="CSE student and junior data analyst from Dhaka, Bangladesh.">
+  <meta property="og:image" content="images/about-me.png">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%237a5cf0'/%3E%3Cstop offset='1' stop-color='%23ffb347'/%3E%3C/linearGradient%3E%3C/defs%3E%3Cpath fill='url(%23g)' d='M32 4c14 0 28 10 28 26s-12 30-28 30S4 46 4 32 18 4 32 4z'/%3E%3C/svg%3E">
 
-    <link href="https://fonts.googleapis.com/css?family=Poppins:100,200,300,400,500,600,700,800,900" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400..800&family=Instrument+Sans:wght@400..700&display=swap" rel="stylesheet">
 
-    <link rel="stylesheet" href="css/open-iconic-bootstrap.min.css">
-    <link rel="stylesheet" href="css/animate.css">
-
-    <link rel="stylesheet" href="css/owl.carousel.min.css">
-    <link rel="stylesheet" href="css/owl.theme.default.min.css">
-    <link rel="stylesheet" href="css/magnific-popup.css">
-
-    <link rel="stylesheet" href="css/aos.css">
-
-    <link rel="stylesheet" href="css/ionicons.min.css">
-
-    <link rel="stylesheet" href="css/flaticon.css">
-    <link rel="stylesheet" href="css/icomoon.css">
-    <link rel="stylesheet" href="css/style.css">
-
-
-
-<style>
-
-/*======================================
-//--//-->   ABOUT
-======================================*/
-
-.about-mf .box-shadow-full {
-  padding-top: 4rem;
-  padding-bottom: 4rem;
-}
-
-.about-mf .about-img {
-  margin-bottom: 2rem;
-}
-
-.about-mf .about-img img {
-  margin-left: 10px;
-}
-
-
-.skill-mf .progress {
-  /* background-color: #cde1f8; */
-  margin: .5rem 0 1.2rem 0;
-  border-radius: 0;
-  height: .7rem;
-}
-
-.skill-mf .progress .progress-bar {
-  height: .7rem;
-  background-color: rgb(224, 241, 31);
-}
-
-
-/* Animation styles */
-#typing-animation {
-  position: relative;
-  font-size: 30px;
-  font-weight: bold;
-  color: rgb(255, 255, 255);
-  overflow: hidden;
-  white-space: nowrap;
-  animation: typing 3s steps(20, end) infinite;
-}
-
-#typing-animation:before {
-  content: "";
-  /* position: absolute; */
-  top: 0;
-  left: 0;
-  width: 0;
-  height: 100%;
-  background-color: #ccc;
-  animation: typing-cursor 0.5s ease-in-out infinite;
-}
-
-@keyframes typing {
-  from {
-    width: 0;
-  }
-  to {
-    width: 100%;
-  }
-}
-
-@keyframes typing-cursor {
-  from {
-    width: 5px;
-  }
-  to {
-    width: 0;
-  }
-}
-
-
-/* project image zoom effect */
-
-.zoom-effect {
-  overflow: hidden;
-  transition: transform 0.3s ease-out;
-}
-
-.zoom-effect:hover {
-  transform: scale(1.1);
-}
-
-  /* Add this at the end of your existing CSS */
-  .snowflake {
-    position: fixed;
-    pointer-events: none;
-    width: 6px;
-    height: 6px;
-    background: white;
-    border-radius: 50%;
-    filter: blur(1px);
-    animation: fall linear forwards;
-  }
-
-  @keyframes fall {
-    0% {
-      transform: translateY(0) translateX(0);
-      opacity: 1;
+  <style>
+    /* ---------- Tokens (taken from the painting in the hero) ---------- */
+    :root {
+      --night: #0d1026;
+      --night-2: #161a3b;
+      --dusk: #7a5cf0;
+      --ember: #ffb347;
+      --sakura: #ff8fb1;
+      --text: #eeecff;
+      --muted: #b4b2d6;
+      --glass: rgba(255, 255, 255, 0.07);
+      --glass-edge: rgba(255, 255, 255, 0.16);
+      --radius-card: 30px;
+      --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+      --body: "Instrument Sans", "Segoe UI", system-ui, sans-serif;
     }
-    100% {
-      transform: translateY(100px) translateX(20px);
-      opacity: 0;
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; scroll-padding-top: 90px; }
+    body {
+      margin: 0;
+      font-family: var(--body);
+      font-size: 1.05rem;
+      line-height: 1.65;
+      color: var(--text);
+      background: var(--night);
+      -webkit-font-smoothing: antialiased;
+      overflow-x: hidden;
     }
-  }
-</style>
+    a { color: inherit; }
+    img { max-width: 100%; display: block; }
+    h1, h2, h3 { font-family: var(--display); line-height: 1.08; margin: 0; letter-spacing: -0.02em; }
+    p { margin: 0 0 1rem; }
+    :focus-visible { outline: 3px solid var(--ember); outline-offset: 3px; border-radius: 12px; }
 
-</style>
+    .skip { position: fixed; left: 16px; top: -60px; z-index: 100; padding: 10px 18px; border-radius: 999px; background: var(--ember); color: #2a1604; font-weight: 600; text-decoration: none; transition: top .2s; }
+    .skip:focus { top: 16px; }
+    .wrap { width: min(1120px, 100% - 40px); margin-inline: auto; }
+    section { padding: 110px 0 40px; position: relative; }
+    .section-title { font-size: clamp(2rem, 4.5vw, 3.2rem); font-weight: 700; margin-bottom: 14px; }
+    .section-lead { color: var(--muted); max-width: 52ch; margin-bottom: 40px; }
 
+    /* ---------- Morphing background ---------- */
+    .aurora { position: fixed; inset: 0; z-index: -1; overflow: hidden; background:
+      radial-gradient(1200px 700px at 80% -10%, #2a1f5c 0%, transparent 60%),
+      radial-gradient(900px 600px at 0% 100%, #3a1d4f 0%, transparent 60%),
+      var(--night); }
+    .aurora i {
+      position: absolute; display: block; filter: blur(70px); opacity: .55;
+      animation: morph 18s ease-in-out infinite, drift 26s ease-in-out infinite alternate;
+    }
+    .aurora i:nth-child(1) { width: 46vmax; height: 46vmax; left: -12vmax; top: -10vmax; background: var(--dusk); }
+    .aurora i:nth-child(2) { width: 38vmax; height: 38vmax; right: -10vmax; top: 30vh; background: var(--sakura); opacity: .32; animation-duration: 22s, 31s; }
+    .aurora i:nth-child(3) { width: 34vmax; height: 34vmax; left: 25vw; bottom: -18vmax; background: var(--ember); opacity: .28; animation-duration: 16s, 24s; }
 
-  </head>
-  <!-- < data-spy="scroll" data-target=".site-navbar-target" data-offset="300"> -->
+    @keyframes morph {
+      0%, 100% { border-radius: 60% 40% 30% 70% / 60% 30% 70% 40%; }
+      33%      { border-radius: 30% 60% 70% 40% / 50% 60% 30% 60%; }
+      66%      { border-radius: 50% 50% 40% 60% / 30% 60% 50% 70%; }
+    }
+    @keyframes drift {
+      from { transform: translate3d(0, 0, 0) rotate(0deg); }
+      to   { transform: translate3d(6vw, 5vh, 0) rotate(40deg); }
+    }
 
+    /* ---------- Glass ---------- */
+    .glass {
+      --mx: 50%; --my: 0%;
+      position: relative;
+      background:
+        radial-gradient(420px circle at var(--mx) var(--my), rgba(255,255,255,.14), transparent 60%),
+        var(--glass);
+      border: 1px solid var(--glass-edge);
+      border-radius: var(--radius-card);
+      box-shadow: inset 0 1px 0 rgba(255,255,255,.22), 0 24px 60px -24px rgba(0,0,0,.7);
+      -webkit-backdrop-filter: blur(20px) saturate(150%);
+      backdrop-filter: blur(20px) saturate(150%);
+    }
+    @supports not ((backdrop-filter: blur(1px)) or (-webkit-backdrop-filter: blur(1px))) {
+      .glass { background: rgba(28, 32, 70, .92); }
+    }
 
-    <nav class="navbar navbar-expand-lg navbar-dark ftco_navbar ftco-navbar-light site-navbar-target" id="ftco-navbar">
-	    <div class="container">
-	      <a class="navbar-brand" href="index.html">MD Ahnaf Hossain</a>
-	      <button class="navbar-toggler js-fh5co-nav-toggle fh5co-nav-toggle" type="button" data-toggle="collapse" data-target="#ftco-nav" aria-controls="ftco-nav" aria-expanded="false" aria-label="Toggle navigation">
-	        <span class="oi oi-menu"></span> Menu
-	      </button>
+    /* Cards start as a blob and settle into their card shape as they scroll in */
+    .reveal { opacity: 0; border-radius: 58% 42% 55% 45% / 48% 56% 44% 52%; transform: scale(.94); transition: opacity .7s ease, transform .9s cubic-bezier(.2,.8,.2,1), border-radius 1s cubic-bezier(.2,.8,.2,1); }
+    .reveal.in { opacity: 1; transform: none; border-radius: var(--radius-card); }
 
-	      <div class="collapse navbar-collapse" id="ftco-nav">
-	        <ul class="navbar-nav nav ml-auto">
-	          <li class="nav-item"><a href="#home-section" class="nav-link"><span>Home</span></a></li>
-	          <li class="nav-item"><a href="#about-section" class="nav-link"><span>About</span></a></li>
-	          <li class="nav-item"><a href="#resume-section" class="nav-link"><span>Resume</span></a></li>
-	          <li class="nav-item"><a href="#project-section" class="nav-link"><span>Projects</span></a></li>
-	          <li class="nav-item"><a href="#contact-section" class="nav-link"><span>Contact</span></a></li>
-	        </ul>
-	      </div>
-	    </div>
-	  </nav>
-	  <section id="home-section" class="hero">
-		  <div class="home-slider  owl-carousel">
-	       <div class="slider-item ">
-	      	<div class="overlay"></div>
-	         <div class="container">
-	          <div class="row d-md-flex no-gutters slider-text align-items-end justify-content-end" data-scrollax-parent="true">
-	          	<div class="one-third js-fullheight order-md-last img" style="background-image:url(images/bg_1.png);">
-	          	 <div class="overlay"></div>
-	          	</div>
-		          <div class="one-forth d-flex  align-items-center ftco-animate" data-scrollax=" properties: { translateY: '70%' }">
-		          	<div class="text">
-		          		<span class="subheading">Hello!</span>
-			            <h1 class="mb-4 mt-3">I'm <span>Ahnaf Hossain</span></h1>
+    /* ---------- Buttons ---------- */
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center;
+      padding: 14px 28px; font: 600 1rem var(--body); text-decoration: none; color: var(--text);
+      border-radius: 999px; border: 1px solid var(--glass-edge); background: var(--glass);
+      -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px);
+      transition: border-radius .5s cubic-bezier(.2,.8,.2,1), transform .3s ease, background .3s ease;
+    }
+    .btn:hover { border-radius: 22px 40px 22px 40px; transform: translateY(-2px); background: rgba(255,255,255,.13); }
+    .btn.primary { background: linear-gradient(135deg, var(--ember), #ff8a4c); color: #2a1604; border-color: transparent; }
+    .btn.primary:hover { background: linear-gradient(135deg, #ffc267, #ff9a62); }
 
-						<!-- Element to contain animated typing -->
-						<span id="typing-animation"></span>
+    /* ---------- Floating nav ---------- */
+    .nav {
+      position: fixed; top: 16px; left: 50%; transform: translateX(-50%); z-index: 50;
+      display: flex; align-items: center; gap: 6px; padding: 8px 10px 8px 22px;
+      max-width: calc(100vw - 24px);
+      border-radius: 999px;
+    }
+    .nav .brand { font: 700 1rem var(--display); text-decoration: none; margin-right: 14px; white-space: nowrap; }
+    .nav ul { list-style: none; margin: 0; padding: 0; display: flex; position: relative; overflow-x: auto; scrollbar-width: none; }
+    .nav ul::-webkit-scrollbar { display: none; }
+    .nav a.link { position: relative; z-index: 1; display: block; padding: 8px 16px; font-size: .95rem; font-weight: 500; color: var(--muted); text-decoration: none; border-radius: 999px; transition: color .3s; }
+    .nav a.link.active, .nav a.link:hover { color: #fff; }
+    .nav .blobber {
+      position: absolute; top: 0; bottom: 0; left: 0; width: 60px; border-radius: 999px;
+      background: linear-gradient(135deg, rgba(122,92,240,.85), rgba(255,143,177,.7));
+      transition: transform .55s cubic-bezier(.3,1.3,.5,1), width .55s cubic-bezier(.3,1.3,.5,1);
+      z-index: 0;
+    }
 
-						<script>
+    /* ---------- Hero ---------- */
+    .hero { min-height: 100vh; display: flex; align-items: center; padding: 120px 0 60px; }
+    .hero-grid { display: grid; grid-template-columns: 1.05fr .95fr; gap: 50px; align-items: center; }
+    .hello { font-size: 1.15rem; color: var(--ember); font-weight: 600; margin-bottom: 14px; }
+    .hero h1 {
+      font-size: clamp(2.8rem, 7.2vw, 5.6rem); font-weight: 800; margin-bottom: 20px;
+      background: linear-gradient(100deg, #fff 20%, #d9ccff 55%, var(--sakura) 100%);
+      -webkit-background-clip: text; background-clip: text; color: transparent;
+    }
+    .roles { font: 600 clamp(1.5rem, 3.4vw, 2.2rem) var(--display); min-height: 1.4em; color: var(--ember); margin-bottom: 8px; }
+    .caret { display: inline-block; width: 3px; height: .95em; margin-left: 4px; vertical-align: -0.1em; background: var(--ember); animation: blink 1s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    .hero .tagline { font-size: 1.25rem; color: var(--muted); margin-bottom: 34px; }
+    .hero .actions { display: flex; flex-wrap: wrap; gap: 14px; }
 
-						// Initialize the typing animation
-						const typingAnimationElement = document.getElementById('typing-animation');
+    .portrait { position: relative; justify-self: center; width: min(430px, 82vw); aspect-ratio: 1 / 1.08; }
+    .portrait .ring, .portrait .blob { position: absolute; inset: 0; animation: morph 14s ease-in-out infinite; }
+    .portrait .ring { inset: -16px; border: 2px solid rgba(255, 179, 71, .55); animation-duration: 20s; animation-direction: reverse; }
+    .portrait .blob { overflow: hidden; box-shadow: 0 0 0 1px var(--glass-edge), 0 40px 90px -20px rgba(122, 92, 240, .7); background: var(--night-2); }
+    .portrait .blob img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 45%; transform: scale(1.12); animation: sway 16s ease-in-out infinite alternate; }
+    @keyframes sway { from { transform: scale(1.12) translate(-1.5%, 0); } to { transform: scale(1.2) translate(1.5%, -1.5%); } }
+    .chip { position: absolute; padding: 10px 18px; font-size: .92rem; font-weight: 600; border-radius: 999px; white-space: nowrap; animation: bob 6s ease-in-out infinite; }
+    .chip.one { left: -22px; bottom: 14%; }
+    .chip.two { right: -14px; top: 10%; animation-delay: -3s; }
+    @keyframes bob { 0%, 100% { translate: 0 0; } 50% { translate: 0 -10px; } }
 
-						// Create an array of typing text
-						const typingTexts = [
-						'Student  ',
-                        'Data Analyst ',
-                        'Developer  ',
-						'Programmer  ',
-						];
+    /* ---------- About ---------- */
+    .about-card { padding: clamp(24px, 4vw, 48px); display: grid; grid-template-columns: 340px 1fr; gap: clamp(28px, 5vw, 56px); }
+    .profile { display: flex; flex-direction: column; gap: 22px; }
+    .profile .photo { width: 190px; aspect-ratio: 1; margin-inline: auto; border-radius: 50%; overflow: hidden; border: 3px solid rgba(255,255,255,.25); animation: morph 12s ease-in-out infinite; box-shadow: 0 20px 50px -15px rgba(255,179,71,.45); }
+    .profile .photo img { width: 100%; height: 100%; object-fit: cover; }
+    .facts { display: grid; gap: 10px; margin: 0; padding: 0; list-style: none; font-size: .98rem; }
+    .facts li { display: flex; flex-direction: column; padding-bottom: 10px; border-bottom: 1px solid rgba(255,255,255,.1); }
+    .facts li:last-child { border-bottom: 0; }
+    .facts b { color: var(--muted); font-weight: 500; font-size: .85rem; }
+    .about-text p { color: #dedcf5; }
+    .details { list-style: none; padding: 0; margin: 26px 0 0; display: grid; gap: 12px; }
+    .details li { display: grid; grid-template-columns: 130px 1fr; gap: 14px; padding: 14px 18px; border-radius: 18px; background: rgba(255,255,255,.05); border: 1px solid rgba(255,255,255,.08); }
+    .details b { color: var(--ember); font-weight: 600; }
+    .stat { display: flex; align-items: center; gap: 22px; flex-wrap: wrap; margin-top: 30px; }
+    .stat .num { font: 800 3rem var(--display); color: var(--ember); }
 
-						// Create a function to display the typing animation for a given text
-						function playTypingAnimation(text) {
-						// Loop through each character and add it to the element
-						for (let i = 0; i < text.length; i++) {
-							setTimeout(() => {
-							typingAnimationElement.textContent += text[i];
-							}, i * 200); // Increase the delay to slow down the typing animation
-						}
+    .skills { grid-column: 1 / -1; margin-top: 10px; }
+    .skills h3 { font-size: 1.5rem; margin-bottom: 20px; }
+    .skill-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 18px 30px; }
+    .skill .row { display: flex; justify-content: space-between; font-weight: 600; margin-bottom: 8px; }
+    .skill .row span:last-child { color: var(--muted); font-weight: 500; }
+    .track { height: 14px; border-radius: 999px; background: rgba(255,255,255,.09); overflow: hidden; }
+    .fill { height: 100%; width: 0; border-radius: 999px; background: linear-gradient(90deg, var(--dusk), var(--sakura), var(--ember)); transition: width 1.4s cubic-bezier(.2,.8,.2,1); }
 
-						// Once the animation is complete, reset the text and start over
-						setTimeout(() => {
-							typingAnimationElement.textContent = '';
-							playTypingAnimation(typingTexts[(typingTexts.indexOf(text) + 1) % typingTexts.length]);
-						}, text.length * 200);
-						}
+    /* ---------- Resume ---------- */
+    .edu-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 24px; }
+    .edu { padding: 34px; }
+    .edu time { display: inline-block; padding: 6px 16px; font-weight: 600; font-size: .92rem; border-radius: 999px; background: linear-gradient(135deg, rgba(122,92,240,.7), rgba(255,143,177,.55)); margin-bottom: 16px; }
+    .edu h3 { font-size: 1.5rem; margin-bottom: 8px; }
+    .edu .place { color: var(--ember); font-weight: 600; margin-bottom: 8px; }
+    .edu p:last-child { margin-bottom: 0; color: var(--muted); }
 
-						// Start the typing animation loop
-						playTypingAnimation(typingTexts[0]);
+    /* ---------- Projects ---------- */
+    .projects-card { padding: clamp(28px, 5vw, 60px); text-align: center; }
+    .projects-card h3 { font-size: clamp(1.5rem, 3.2vw, 2.2rem); margin-bottom: 14px; }
+    .projects-card p { color: var(--muted); max-width: 46ch; margin-inline: auto; margin-bottom: 28px; }
 
-						</script>
+    /* ---------- Contact ---------- */
+    .contact-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 22px; }
+    .contact { padding: 30px 26px; text-align: center; overflow-wrap: anywhere; }
+    .contact .ico { width: 60px; height: 60px; margin: 0 auto 18px; display: grid; place-items: center; border-radius: 50%; background: linear-gradient(135deg, var(--dusk), var(--sakura)); animation: morph 10s ease-in-out infinite; }
+    .contact .ico svg { width: 26px; height: 26px; stroke: #fff; fill: none; stroke-width: 1.8; stroke-linecap: round; stroke-linejoin: round; }
+    .contact h3 { font-size: 1.2rem; margin-bottom: 8px; }
+    .contact p { margin: 0; color: var(--muted); }
+    .contact a { text-decoration: none; border-bottom: 1px solid rgba(255,255,255,.3); }
+    .contact a:hover { color: var(--ember); border-color: var(--ember); }
+    .socials { display: flex; flex-wrap: wrap; gap: 12px; justify-content: center; margin-top: 44px; align-items: center; }
+    .socials span { color: var(--muted); margin-right: 6px; }
+    .socials a { padding: 10px 20px; font-weight: 600; font-size: .95rem; text-decoration: none; border-radius: 999px; border: 1px solid var(--glass-edge); background: var(--glass); transition: border-radius .5s cubic-bezier(.2,.8,.2,1), background .3s; }
+    .socials a:hover { border-radius: 16px 30px 16px 30px; background: rgba(255,255,255,.14); }
 
-						<br>
-						<br>
-			            <h2>A Junior Data Analyst</h2>
-						<!-- <h2 class="d-flex" style="margin-bottom: 0">With over 5 years of experience</h2> -->
-						<!-- <br> -->
-			            <p><a href="https://www.youtube.com/@ahnafhossain04" class="btn btn-primary py-3 px-4">YouTube</a>
-							<a href="https://github.com/ahnaf-hossain2" class="btn btn-white btn-outline-white py-3 px-4">My works</a></p>
-		            </div>
-		          </div>
-	        	</div>
-	        </div>
-	      </div>
-		</div>
-    </section>
+    footer { padding: 70px 0 40px; text-align: center; color: var(--muted); font-size: .92rem; }
 
+    /* ---------- Cursor sparkles (your snow effect, kept and tidied) ---------- */
+    .spark { position: fixed; z-index: 60; width: 6px; height: 6px; border-radius: 50%; background: #fff; filter: blur(1px); pointer-events: none; animation: fall 1.6s ease-out forwards; }
+    @keyframes fall { from { opacity: 1; transform: translate(0, 0); } to { opacity: 0; transform: translate(var(--dx, 10px), 70px); } }
 
+    /* ---------- Responsive ---------- */
+    @media (max-width: 900px) {
+      .hero-grid { grid-template-columns: 1fr; text-align: left; }
+      .portrait { order: -1; width: min(320px, 78vw); }
+      .about-card { grid-template-columns: 1fr; }
+      .details li { grid-template-columns: 1fr; gap: 2px; }
+    }
+    @media (max-width: 560px) {
+      .nav { padding: 6px; }
+      .nav .brand { display: none; }
+      .nav a.link { padding: 8px 11px; font-size: .88rem; }
+      .chip.one { left: -6px; }
+      .chip.two { right: -6px; }
+    }
 
-    <section class="ftco-about img ftco-section ftco-no-pb" id="about-section">
-    	<div class="container">
-			<div class="row">
-				<div class="row d-flex align-items-stretch">
-				<!-- <div class="row d-flex"> -->
-					<div class="col-md-6 col-lg-5 d-flex">
-						<div class="img-about img d-flex align-items-stretch">
-							<div class="overlay">
-								<div class="row">
-									<div class="col-sm-6 col-md-5">
-									  <div class="about-img">
-										<img src="images/about-me.png" class="img-fluid rounded b-shadow-a" alt="">
-									  </div>
-									</div>
-									<!-- Details next to profile image -->
-									<div class="col-sm-6 col-md-7">
-									  <div class="about-info">
-										<p><span class="title-s">Name: </span> <span>MD Ahnaf Hossain</span></p>
-										<p><span class="title-s">Job Role: </span> <span>Student</span></p>
-										<p><span class="title-s">Education: </span> <span>Bsc in CSE</span></p>
-										<p><span class="title-s">Address: </span> <span>Dhaka, Bangladesh</span></p>
-										<p><span class="title-s">Interests: </span> <span>Data Science, Software Development</span></p>
-									  </div>
-									</div>
-								  </div>
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      *, *::before, *::after { animation: none !important; transition-duration: .01ms !important; }
+      .reveal { opacity: 1; transform: none; border-radius: var(--radius-card); }
+      .spark { display: none; }
+    }
+  </style>
+</head>
+<body>
+  <a class="skip" href="#about">Skip to content</a>
+  <div class="aurora" aria-hidden="true"><i></i><i></i><i></i></div>
 
-								<div class="skill-mf">
-									<p class="title-s">Skills</p>
-									<span>PYTHON</span> <span class="pull-right"></span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 95%;" aria-valuenow="95" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
+  <nav class="nav glass" aria-label="Main">
+    <a class="brand" href="#home">MD Ahnaf Hossain</a>
+    <ul id="navlinks">
+      <span class="blobber" id="blobber" aria-hidden="true"></span>
+      <li><a class="link active" href="#home">Home</a></li>
+      <li><a class="link" href="#about">About</a></li>
+      <li><a class="link" href="#resume">Resume</a></li>
+      <li><a class="link" href="#projects">Projects</a></li>
+      <li><a class="link" href="#contact">Contact</a></li>
+    </ul>
+  </nav>
 
-									<span>C++</span> <span class="pull-right"></span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-
-									<span>JAVA</span> <span class="pull-right"></span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 90%" aria-valuenow="90" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-
-									<span>HTML</span> <span class="pull-right"><! percentage meter></span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 85%" aria-valuenow="85" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-
-									<span>Machine Learning</span> <span class="pull-right"></span>
-									<div class="progress">
-										<div class="progress-bar" role="progressbar" style="width: 80%" aria-valuenow="80" aria-valuemin="0"
-											aria-valuemax="100"></div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-
-					<div class="col-md-6 col-lg-7 pl-lg-5 pb-5">
-						<div class="row justify-content-start pb-3">
-							<div class="col-md-12 heading-section ftco-animate">
-
-								<h1 class="big">About</h1>
-								<h2 class="mb-4">About Me</h2>
-
-								<p>Hi👋, I’m MD Ahnaf Hossain, but you can call me Ahnaf. I’m a Computer Science and Engineering student from Dhaka, Bangladesh. I’m passionate about programming, problem-solving, Machine Learning, Cybersecurity, and Data Analysis with experience in Python, C++, HTML, and basic IT skills.
-
-Outside of academics, I enjoy playing badminton 🏸, watching documentaries, and working on personal projects. My dream is to join a FAANG company and excel in cybersecurity and 🐞 bug hunting.</p>
-								<ul class="about-info mt-4 px-md-0 px-2">
-									<li class="d-flex"><span>Profile:</span> <span>Student</span></li>
-									<!-- <li class="d-flex"><span>Domain:</span> <span>Retail, Ecommerce, BFSI &amp; Digital Marketing</span></li> -->
-									<li class="d-flex"><span>Education:</span> <span>Bachelor of COMPUTER SCIENCE & ENGINEERING</span></li>
-									<li class="d-flex"><span>Language:</span> <span>Bangla, English, Hindi</span></li>
-									<!-- <li class="d-flex"><span>BI Tools:</span> <span>Microsoft Power BI, Looker &amp; Tableau</span></li> -->
-									<li class="d-flex"><span>Minor Skills:</span> <span>Cloud, Excel, Git, Google Analytics, Linux &amp; SEO</span></li>
-									<li class="d-flex"><span>Interest:</span> <span>Traveling, Travel Photography, Playing Badminton</span></li>
-
-								</ul>
-							</div>
-						</div>
-
-
-						<div class="counter-wrap ftco-animate d-flex mt-md-3">
-							<div class="text">
-								<p class="mb-4">
-									<span class="number" data-number="10">0</span> <span>+</span>
-									<span>&nbsp; Projects completed</span>
-								</p>
-								<p><a href="https://github.com/ahnaf-hossain2" class="btn btn-primary py-3 px-3">GitHub</a></p>
-							</div>
-						</div>
-					</div>
-				</div>
-			</div>
-		</div>
-    </section>
-
-
-<!-- ---------------------------------- Resume Section ---------------------------------- -->
-
-    <section class="ftco-section ftco-no-pb" id="resume-section">
-    	<div class="container">
-    		<div class="row justify-content-center pb-5">
-          <div class="col-md-10 heading-section text-center ftco-animate">
-          	<h1 class="big big-2">Resume</h1>
-            <h2 class="mb-4">Resume</h2>
-            <p>
-                I'm still learning and working on my skills. But will soon update my resume here.
-            </p>
-            <!-- <p>Seasoned Senior Data Analyst with 5+ years of experience driving business strategies through data-driven insights. Proven expertise in data science, statistical analysis, machine learning algorithms and project management.</p> -->
+  <main>
+    <!-- Home -->
+    <section id="home" class="hero">
+      <div class="wrap hero-grid">
+        <div>
+          <p class="hello">Hello!</p>
+          <h1>I'm Ahnaf Hossain</h1>
+          <p class="roles" aria-live="off"><span id="role"></span><span class="caret" aria-hidden="true"></span></p>
+          <p class="tagline">A Junior Data Analyst</p>
+          <div class="actions">
+            <a class="btn primary" href="https://www.youtube.com/@ahnafhossain04" target="_blank" rel="noopener">YouTube</a>
+            <a class="btn" href="https://github.com/ahnaf-hossain2" target="_blank" rel="noopener">My works</a>
           </div>
         </div>
 
-		<div class="row">
-			<h1 class="big-4">Experience</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-
-		<div class="row">
-				<!-- <div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">2021-Present</span>
-						<h2>Senior Data Analyst</h2>
-						<span class="position">Merkle</span>
-						<p class="mt-4">Merkle, a leading CXM and media company with over 10K+ professionals globally. It's a part of Dentsu International.
-							<ul>
-								<li>Analysed ad campaigns, clickstream, and customer surveys data, identified an increasing demand and launched a strategic product line.</li>
-								<li>Developed time series forecasting models to predict sales and optimize marketing budgets, got model performance of 92%.</li>
-								<li>Designed and executed A/B tests, performed rigorous statistical analysis. Led to 20% MoM increase in the conversion rate.</li>
-							</ul>
-						</p>
-					</div>
-
-				</div>
-
-				<div class="col-md-6">
-					<div class="resume-wrap ftco-animate">
-						<span class="date">2018-2021</span>
-						<h2>Senior Data Analyst</h2>
-						<span class="position">iQuanti</span>
-						<p class="mt-4">iQuanti is a data-driven digital marketing analytics and solutions company, helps top 100 global brands.
-							<ul>
-								<li>Performed in-depth market research and analysis to create online pages. Resulted in ~100% website growth and 30% increase in conversion rate YoY.</li>
-								<li>Delivered multiple training and mentorship sessions on analytical tools like SQL, MS Excel, Power BI, Tableau and Python.</li>
-								<li>Performed migration and enhancements for merchandising dashboard, involved data integration and its feature improvement.</li>
-							</ul>
-						</p>
-					</div>
-
-				</div>
-			</div> -->
-
-		<br>
-		<br>
-
-		<div class="row">
-			<h1 class="big-4">Education</h1>
-			<div class="underline"></div>
-		</div>
-		<br>
-
-			<div class="row">
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2024-2028</span>
-    					<h2>BSc in Computer Science and Engineering</h2>
-    					<span class="position">American International University Bangladesh</span>
-    					<!-- <p class="mt-4">Grade: First class distinction.</p> -->
-    				</div>
-    			</div>
-
-    			<div class="col-md-6">
-    				<div class="resume-wrap ftco-animate">
-    					<span class="date">2011-2023</span>
-    					<h2>School & College</h2>
-    					<span class="position">Uttara High School & College</span>
-    					<p class="mt-4">Grade: First class distinction.</p>
-    				</div>
-				</div>
-    		</div>
-
-<!-- ---------------------------- CV Download Section ---------------------------- -->
-
-    		<!-- <div class="row justify-content-center mt-5">
-    			<div class="col-md-6 text-center ftco-animate">
-    				<p><a href="#" class="btn btn-primary py-4 px-5">Download CV</a></p>
-    			</div>
-    		</div> -->
-    	</div>
+        <div class="portrait">
+          <div class="ring" aria-hidden="true"></div>
+          <div class="blob"><img src="images/bg_1.png" alt="Painted portrait of Ahnaf surrounded by his interests: coding, gaming, cycling, studying and a cat"></div>
+          <span class="chip glass one">Dhaka, Bangladesh</span>
+          <span class="chip glass two">CSE student</span>
+        </div>
+      </div>
     </section>
 
+    <!-- About -->
+    <section id="about">
+      <div class="wrap">
+        <h2 class="section-title">About me</h2>
+        <div class="about-card glass reveal">
+          <aside class="profile">
+            <div class="photo"><img src="images/about-me.png" alt="Portrait of MD Ahnaf Hossain"></div>
+            <ul class="facts">
+              <li><b>Name</b>MD Ahnaf Hossain</li>
+              <li><b>Job role</b>Student</li>
+              <li><b>Education</b>BSc in CSE</li>
+              <li><b>Address</b>Dhaka, Bangladesh</li>
+              <li><b>Interests</b>Data Science, Software Development</li>
+            </ul>
+          </aside>
 
+          <div class="about-text">
+            <p>Hi 👋, I’m MD Ahnaf Hossain, but you can call me Ahnaf. I’m a Computer Science and Engineering student from Dhaka, Bangladesh. I’m passionate about programming, problem-solving, Machine Learning, Cybersecurity, and Data Analysis with experience in Python, C++, HTML, and basic IT skills.</p>
+            <p>Outside of academics, I enjoy playing badminton 🏸, watching documentaries, and working on personal projects. My dream is to join a FAANG company and excel in cybersecurity and 🐞 bug hunting.</p>
 
-    <section class="ftco-section" id="project-section">
-      <div class="container">
-        <div class="row justify-content-center mb-5 pb-5">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Projects</h1>
-            <h2 class="mb-4">Projects</h2>
-            <p>I will update this section with my latest projects soon.</p>
-            <!-- <p>Below are the sample Data Analytics projects on SQL, Python, Power BI & ML.</p> -->
-          </div>
-        </div>
+            <ul class="details">
+              <li><b>Profile</b><span>Student</span></li>
+              <li><b>Education</b><span>Bachelor of Computer Science &amp; Engineering</span></li>
+              <li><b>Language</b><span>Bangla, English, Hindi</span></li>
+              <li><b>Minor skills</b><span>Cloud, Excel, Git, Google Analytics, Linux &amp; SEO</span></li>
+              <li><b>Interest</b><span>Traveling, Travel Photography, Playing Badminton</span></li>
+            </ul>
 
-        <!-- <div class="row d-flex">
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://github.com/rishabhnmishra/SQL_Music_Store_Analysis/blob/main/Music_Store_Query.sql" class="block-20 zoom-effect" style="background-image: url('images/proj_1.jpg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://github.com/rishabhnmishra/SQL_Music_Store_Analysis/blob/main/Music_Store_Query.sql">Digital Music Store Data Analysis using SQL</a></h3>
-                <p>Analyzed music store data using advanced SQL queires to identify gaps and increase the business growth.</p>
-              </div>
+            <div class="stat">
+              <div><span class="num" data-count="10">0</span><span class="num">+</span></div>
+              <div>Projects completed</div>
+              <a class="btn primary" href="https://github.com/ahnaf-hossain2" target="_blank" rel="noopener">GitHub</a>
             </div>
           </div>
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry justify-content-end">
-              <a href="https://github.com/rishabhnmishra/Python_Diwali_Sales_Analysis/blob/main/Diwali_Sales_Analysis.ipynb" class="block-20 zoom-effect" style="background-image: url('images/proj_2.jpg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
 
-                <h3 class="heading"><a href="https://github.com/rishabhnmishra/Python_Diwali_Sales_Analysis/blob/main/Diwali_Sales_Analysis.ipynb">Data Analysis using Python Project for Beginners</a></h3>
-                <p>Performed exploratory data analysis on diwali sales data using Python to improve the customer experience.</p>
-              </div>
-            </div>
-          </div>
-          <div class="col-md-4 d-flex ftco-animate">
-          	<div class="blog-entry">
-              <a href="https://github.com/rishabhnmishra/Madhav_Store_Analysis_PowerBI/blob/main/Madhav%20Store%20dashboard.jpg" class="block-20 zoom-effect" style="background-image: url('images/proj_3.jpg');">
-              </a>
-              <div class="text mt-3 float-right d-block">
-
-                <h3 class="heading"><a href="https://github.com/rishabhnmishra/Madhav_Store_Analysis_PowerBI/blob/main/Madhav%20Store%20dashboard.jpg">Power BI Sales dashboard Project for Beginners</a></h3>
-                <p>Designed a power bi dashboard for Madhav Store to track and analyze the online sales data acorss India.</p>
-              </div>
-            </div>
-          </div>
-        </div>
-	<br>
-		<!-- added justify-content-center to center align the last two projects -->
-		<div class="row d-flex justify-content-center">
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-				<a href="https://github.com/rishabhnmishra/sales_forecasting/tree/main" class="block-20 zoom-effect" style="background-image: url('images/proj_4.jpg');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-
-				  <h3 class="heading"><a href="https://github.com/rishabhnmishra/sales_forecasting/tree/main">Sales Forecast- Time Series Forecasting</a></h3>
-				  <p>Used multiple machine learning models to forecast sales (retail store) and performed time series analysis.</p>
-				</div>
-			  </div>
-			</div>
-			<div class="col-md-4 d-flex ftco-animate">
-				<div class="blog-entry justify-content-end">
-				<a href="https://github.com/rishabhnmishra/customer_segmentation/blob/main/Customer_Segmentation-final.ipynb" class="block-20 zoom-effect" style="background-image: url('images/proj_5.jpg');">
-				</a>
-				<div class="text mt-3 float-right d-block">
-
-				  <h3 class="heading"><a href="https://github.com/rishabhnmishra/customer_segmentation/blob/main/Customer_Segmentation-final.ipynb">Customer Segmentation using clustering model</a></h3>
-				  <p>Developed a ML model to give various recommendations of financial products &amp; services on target customer groups.</p>
-				</div>
-			  </div>
-			</div>
-		 </div> -->
-	  </div>
-    </section>
-
-	<section class="ftco-section ftco-no-pt ftco-no-pb ftco-counter img" id="section-counter">
-      <div class="container">
-		<div class="row d-md-flex align-items-center">
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="20">0</strong>
-                <span>Achievements</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="30">0</strong>
-                <span>Projects</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="1000">0</strong>
-                <span>Mentored Students</span>
-              </div>
-            </div>
-          </div>
-          <div class="col-md d-flex justify-content-center counter-wrap ftco-animate">
-            <div class="block-18">
-              <div class="text">
-                <strong class="number" data-number="500">0</strong>
-                <span>Cups of coffee</span>
-              </div>
+          <div class="skills">
+            <h3>Skills</h3>
+            <div class="skill-grid">
+              <div class="skill"><div class="row"><span>Python</span><span>95%</span></div><div class="track"><div class="fill" data-w="95"></div></div></div>
+              <div class="skill"><div class="row"><span>C++</span><span>85%</span></div><div class="track"><div class="fill" data-w="85"></div></div></div>
+              <div class="skill"><div class="row"><span>Java</span><span>90%</span></div><div class="track"><div class="fill" data-w="90"></div></div></div>
+              <div class="skill"><div class="row"><span>HTML</span><span>85%</span></div><div class="track"><div class="fill" data-w="85"></div></div></div>
+              <div class="skill"><div class="row"><span>Machine Learning</span><span>80%</span></div><div class="track"><div class="fill" data-w="80"></div></div></div>
             </div>
           </div>
         </div>
       </div>
+    </section>
 
-	  <div class="ftco-section ftco-hireme img margin-top" style="background-image: url(images/bg_1.jpg)">
-			<!-- <div class="container"> -->
-				<div class="row justify-content-center">
-					<div class="col-md-7 ftco-animate text-center">
-						<h2>Explore more projects on<span> GitHub  </span> </h2>
-						<div class="heading"> <h4> I love to solve DSA problems &amp; uncover hidden data stories </h4>
-						<br>
-						<p><a href="https://github.com/ahnaf-hossain2" class="btn btn-primary py-3 px-5">GitHub</a></p>
-						</div>
-					</div>
-				</div>
-			<!-- </div> -->
-		</div>
-	</section>
+    <!-- Resume -->
+    <section id="resume">
+      <div class="wrap">
+        <h2 class="section-title">Resume</h2>
+        <p class="section-lead">I'm still learning and working on my skills. But will soon update my resume here.</p>
+        <div class="edu-grid">
+          <article class="edu glass reveal">
+            <time>2024 – 2028</time>
+            <h3>BSc in Computer Science and Engineering</h3>
+            <p class="place">American International University Bangladesh</p>
+          </article>
+          <article class="edu glass reveal">
+            <time>2011 – 2023</time>
+            <h3>School &amp; College</h3>
+            <p class="place">Uttara High School &amp; College</p>
+            <p>Grade: First class distinction.</p>
+          </article>
+        </div>
+      </div>
+    </section>
 
+    <!-- Projects -->
+    <section id="projects">
+      <div class="wrap">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-card glass reveal">
+          <h3>I will update this section with my latest projects soon.</h3>
+          <p>I love to solve DSA problems &amp; uncover hidden data stories. Until then, my code lives on GitHub.</p>
+          <a class="btn primary" href="https://github.com/ahnaf-hossain2" target="_blank" rel="noopener">Explore more projects on GitHub</a>
+        </div>
+      </div>
+    </section>
 
+    <!-- Contact -->
+    <section id="contact">
+      <div class="wrap">
+        <h2 class="section-title">Contact me</h2>
+        <p class="section-lead">Below are the details to reach out to me!</p>
 
-    <section class="ftco-section contact-section ftco-no-pb" id="contact-section">
-      <div class="container">
-      	<div class="row justify-content-center mb-5 pb-3">
-          <div class="col-md-7 heading-section text-center ftco-animate">
-            <h1 class="big big-2">Contact</h1>
-            <h2 class="mb-4">Contact Me</h2>
-            <p>Below are the details to reach out to me!</p>
+        <div class="contact-grid">
+          <div class="contact glass reveal">
+            <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 21s-7-6.2-7-11a7 7 0 0 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></div>
+            <h3>Address</h3>
+            <p>Dhaka, Bangladesh</p>
+          </div>
+          <div class="contact glass reveal">
+            <div class="ico"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2z"/></svg></div>
+            <h3>Contact number</h3>
+            <p><a href="tel:+8801965572506">+88 019 655 72506</a></p>
+          </div>
+          <div class="contact glass reveal">
+            <div class="ico"><svg viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="m4 7 8 6 8-6"/></svg></div>
+            <h3>Email address</h3>
+            <p><a href="mailto:24-57370-2@student.aiub.edu">24-57370-2@student.aiub.edu</a></p>
+          </div>
+          <div class="contact glass reveal">
+            <div class="ico"><svg viewBox="0 0 24 24"><path d="M12 4v11"/><path d="m7 11 5 5 5-5"/><path d="M5 20h14"/></svg></div>
+            <h3>Download resume</h3>
+            <p>Coming soon</p>
           </div>
         </div>
 
-        <div class="row d-flex contact-info mb-5">
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-map-signs"></span>
-          		</div>
-          		<h3 class="mb-4">Address</h3>
-	            <p>Dhaka, Bangladesh</p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-phone2"></span>
-          		</div>
-          		<h3 class="mb-4">Contact Number</h3>
-	            <p><a href="tel://0101010101">+88 019 655 72506</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-paper-plane"></span>
-          		</div>
-          		<h3 class="mb-4">Email Address</h3>
-	            <p><a href="mailto:24-57370-2@student.aiub.edu">24-57370-2@student.aiub.edu</a></p>
-	          </div>
-          </div>
-          <div class="col-md-6 col-lg-3 d-flex ftco-animate">
-          	<div class="align-self-stretch box p-4 text-center">
-          		<div class="icon d-flex align-items-center justify-content-center">
-          			<span class="icon-globe"></span>
-          		</div>
-          		<h3 class="mb-4">Download Resume</h3>
-	            <p><a href="#">resumelink</a></p>
-	          </div>
-          </div>
+        <div class="socials">
+          <span>Find me on</span>
+          <a href="https://www.youtube.com/@ahnafhossain04" target="_blank" rel="noopener">YouTube</a>
+          <a href="https://www.linkedin.com/in/mdahnafhossain/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="https://x.com/ahnaf_hossain2" target="_blank" rel="noopener">X</a>
+          <a href="https://www.facebook.com/ahnafhossain" target="_blank" rel="noopener">Facebook</a>
+          <a href="https://www.instagram.com/ahnaf_hossain2/" target="_blank" rel="noopener">Instagram</a>
+          <a href="https://github.com/ahnaf-hossain2" target="_blank" rel="noopener">GitHub</a>
+        </div>
+      </div>
+    </section>
+  </main>
 
-		  <div class="container">
-			<br>
-			<br>
-			<!-- <div class="row justify-content-center">
-				<div class="col-md-7 ftco-animate text-center">
-					<h2>Have a<span> Question?  </span> <a href="https://forms.gle/uLaTShUKXraAvHJ77" class="btn btn-primary py-3 px-5">Click Here</a> </h2>
-				</div>
-			</div> -->
-				<br>
-					<ul class="ftco-footer-social list-unstyled d-flex justify-content-center align-items-center mb-0">
-					  <li class="ftco-animate normal-txt">Find me on  </li>
-					  <li class="ftco-animate"><a href="https://www.youtube.com/@ahnafhossain04"><span class="icon-youtube"></span></a></li>
-					  <li class="ftco-animate"><a href="https://www.linkedin.com/in/mdahnafhossain/"><span class="icon-linkedin"></span></a></li>
-					  <li class="ftco-animate"><a href="https://x.com/ahnaf_hossain2"><span class="icon-twitter"></span></a></li>
-					  <li class="ftco-animate"><a href="https://www.facebook.com/ahnafhossain"><span class="icon-facebook"></span></a></li>
-				      <li class="ftco-animate"><a href="https://www.instagram.com/ahnaf_hossain2/"><span class="icon-instagram"></span></a></li>
-				      <li class="ftco-animate"><a href="https://github.com/ahnaf-hossain2" class="icon-github"></a></li>
-					</ul>
-				<br>
-		   </div>
-   </div>
- </section>
+  <footer>
+    <div class="wrap">&copy; <span id="year"></span> MD Ahnaf Hossain. All rights reserved.</div>
+  </footer>
 
+  <script>
+    (function () {
+      var reduce = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
 
+      /* Year */
+      document.getElementById('year').textContent = new Date().getFullYear();
 
+      /* Typing roles */
+      var roles = ['Student', 'Data Analyst', 'Developer', 'Programmer'];
+      var roleEl = document.getElementById('role');
+      if (reduce) {
+        roleEl.textContent = roles.join(' · ');
+      } else {
+        var ri = 0, ci = 0, deleting = false;
+        (function tick() {
+          var word = roles[ri];
+          ci += deleting ? -1 : 1;
+          roleEl.textContent = word.slice(0, ci);
+          var delay = deleting ? 55 : 110;
+          if (!deleting && ci === word.length) { deleting = true; delay = 1300; }
+          else if (deleting && ci === 0) { deleting = false; ri = (ri + 1) % roles.length; delay = 350; }
+          setTimeout(tick, delay);
+        })();
+      }
 
-    <footer class="ftco-footer ftco-section">
-		<div class="container">
-		  <div class="row">
-			<div class="col-md-12 text-center">
+      /* Glass light follows the pointer */
+      document.addEventListener('pointermove', function (e) {
+        var el = e.target.closest && e.target.closest('.glass');
+        if (!el) return;
+        var r = el.getBoundingClientRect();
+        el.style.setProperty('--mx', (e.clientX - r.left) + 'px');
+        el.style.setProperty('--my', (e.clientY - r.top) + 'px');
+      });
 
-			  <p><!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. -->
-	Copyright &copy;<script>document.write(new Date().getFullYear());</script> All rights reserved | <i class="icon-heart color-danger" aria-hidden="true"></i> <!by> <a href="https://colorlib.com" target="_blank">Colorlib</a>
-	<!-- Link back to Colorlib can't be removed. Template is licensed under CC BY 3.0. --></p>
-			</div>
-		  </div>
-		</div>
-	  </footer>
+      /* Cards morph in; skills fill; counter counts */
+      function countUp(el) {
+        var target = +el.dataset.count, start = null;
+        if (reduce) { el.textContent = target; return; }
+        requestAnimationFrame(function step(t) {
+          if (!start) start = t;
+          var p = Math.min((t - start) / 1400, 1);
+          el.textContent = Math.round(target * (1 - Math.pow(1 - p, 3)));
+          if (p < 1) requestAnimationFrame(step);
+        });
+      }
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) {
+          if (!en.isIntersecting) return;
+          var el = en.target;
+          el.classList.add('in');
+          el.querySelectorAll('.fill').forEach(function (f) { f.style.width = f.dataset.w + '%'; });
+          el.querySelectorAll('[data-count]').forEach(countUp);
+          io.unobserve(el);
+        });
+      }, { threshold: 0.15 });
+      document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
 
+      /* Nav: a morphing blob slides to the active section */
+      var links = Array.prototype.slice.call(document.querySelectorAll('#navlinks a.link'));
+      var blobber = document.getElementById('blobber');
+      function moveBlob(a) {
+        blobber.style.width = a.offsetWidth + 'px';
+        blobber.style.transform = 'translateX(' + a.offsetLeft + 'px)';
+      }
+      function setActive(id) {
+        links.forEach(function (a) {
+          var on = a.getAttribute('href') === '#' + id;
+          a.classList.toggle('active', on);
+          if (on) moveBlob(a);
+        });
+      }
+      var sections = links.map(function (a) { return document.querySelector(a.getAttribute('href')); });
+      var spy = new IntersectionObserver(function (entries) {
+        entries.forEach(function (en) { if (en.isIntersecting) setActive(en.target.id); });
+      }, { rootMargin: '-45% 0px -50% 0px' });
+      sections.forEach(function (s) { if (s) spy.observe(s); });
+      window.addEventListener('resize', function () {
+        var a = document.querySelector('#navlinks a.active'); if (a) moveBlob(a);
+      });
+      if (document.fonts && document.fonts.ready) document.fonts.ready.then(function () { setActive('home'); });
+      setActive('home');
 
-
-      <!-- Add this just before the closing </body> tag -->
-<script>
-  document.addEventListener('mousemove', (e) => {
-    const snowContainer = document.getElementById('snow-container');
-
-    // Create 3 snowflakes at once
-    for(let i = 0; i < 3; i++) {
-      const snowflake = document.createElement('div');
-      snowflake.classList.add('snowflake');
-
-      // Position at mouse coordinates
-      snowflake.style.left = `${e.clientX}px`;
-      snowflake.style.top = `${e.clientY}px`;
-
-      // Randomize animation
-      const duration = Math.random() * 3 + 1; // 1-4 seconds
-      const drift = (Math.random() - 0.5) * 40; // -20px to +20px
-
-      snowflake.style.animation =
-        `fall ${duration}s linear forwards`;
-      snowflake.style.setProperty('--drift', `${drift}px`);
-
-      snowContainer.appendChild(snowflake);
-
-      // Remove element after animation
-      setTimeout(() => snowflake.remove(), duration * 1000);
-    }
-  });
-</script>
-
-
-
-  <!-- loader -->
-  <div id="ftco-loader" class="show fullscreen"><svg class="circular" width="48px" height="48px"><circle class="path-bg" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke="#eeeeee"/><circle class="path" cx="24" cy="24" r="22" fill="none" stroke-width="4" stroke-miterlimit="10" stroke="#F96D00"/></svg></div>
-
-
-  <script src="js/jquery.min.js"></script>
-  <script src="js/jquery-migrate-3.0.1.min.js"></script>
-  <script src="js/popper.min.js"></script>
-  <script src="js/bootstrap.min.js"></script>
-  <script src="js/jquery.easing.1.3.js"></script>
-  <script src="js/jquery.waypoints.min.js"></script>
-  <script src="js/jquery.stellar.min.js"></script>
-  <script src="js/owl.carousel.min.js"></script>
-  <script src="js/jquery.magnific-popup.min.js"></script>
-  <script src="js/aos.js"></script>
-  <script src="js/jquery.animateNumber.min.js"></script>
-  <script src="js/scrollax.min.js"></script>
-
-  <script src="js/main.js"></script>
-
-  <!-- Add this just before the closing </body> tag -->
-    <!-- Add this just before the closing </body> tag -->
-<div id="snow-container"></div>
-
-<script>
-  // Snow effect JavaScript code here
-  document.addEventListener('mousemove', (e) => {
-    const snowContainer = document.getElementById('snow-container');
-
-    for(let i = 0; i < 3; i++) {
-      const snowflake = document.createElement('div');
-      snowflake.classList.add('snowflake');
-
-      snowflake.style.left = `${e.clientX}px`;
-      snowflake.style.top = `${e.clientY}px`;
-
-      const duration = Math.random() * 3 + 1;
-      const drift = (Math.random() - 0.5) * 40;
-
-      snowflake.style.animation =
-        `fall ${duration}s linear forwards`;
-      snowflake.style.setProperty('--drift', `${drift}px`);
-
-      snowContainer.appendChild(snowflake);
-
-      setTimeout(() => snowflake.remove(), duration * 1000);
-    }
-  });
-</script>
-
-  </body>
+      /* Cursor sparkles (kept from the snow effect, throttled so it stays light) */
+      if (!reduce) {
+        var last = 0;
+        document.addEventListener('pointermove', function (e) {
+          var now = performance.now();
+          if (now - last < 70) return;
+          last = now;
+          var s = document.createElement('div');
+          s.className = 'spark';
+          s.style.left = e.clientX + 'px';
+          s.style.top = e.clientY + 'px';
+          s.style.setProperty('--dx', ((Math.random() - 0.5) * 40) + 'px');
+          s.addEventListener('animationend', function () { s.remove(); });
+          document.body.appendChild(s);
+        });
+      }
+    })();
+  </script>
+</body>
 </html>
