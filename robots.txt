@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ahnaf-hossain2.github.io/sitemap.xml
