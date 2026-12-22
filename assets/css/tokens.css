@@ -1,0 +1,63 @@
+/* Design tokens. Light and dark values live side by side with light-dark(),
+   so there is one place to change a colour. The theme follows the system
+   unless the visitor picks one (data-theme on <html>). */
+
+@font-face {
+  font-family: "Archivo";
+  src: url("../fonts/archivo-var.woff2") format("woff2");
+  font-weight: 100 900;
+  font-stretch: 62% 125%;
+  font-style: normal;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light dark;
+
+  --font-sans: "Archivo", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --font-mono: ui-monospace, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace;
+
+  /* Surfaces */
+  --bg: light-dark(#f2f5f2, #0a0e0d);
+  --bg-2: light-dark(#e8eee9, #0e1412);
+  --solid: light-dark(#ffffff, #121917);
+  --glass: light-dark(rgba(255, 255, 255, 0.62), rgba(255, 255, 255, 0.045));
+  --glass-2: light-dark(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.085));
+  --line: light-dark(rgba(10, 35, 25, 0.12), rgba(255, 255, 255, 0.1));
+  --line-2: light-dark(rgba(10, 35, 25, 0.26), rgba(255, 255, 255, 0.22));
+  --shadow: light-dark(0 30px 60px -40px rgba(10, 40, 28, 0.35), 0 30px 60px -40px rgba(0, 0, 0, 0.9));
+  --highlight: light-dark(rgba(255, 255, 255, 0.9), rgba(255, 255, 255, 0.07));
+
+  /* Text */
+  --ink: light-dark(#0d1512, #e9f0ed);
+  --ink-2: light-dark(#27372f, #c3cfc9);
+  --muted: light-dark(#52625a, #9aa9a2);
+
+  /* Emerald accent, plus a warm secondary used sparingly */
+  --accent: light-dark(#00694b, #3ddc97);
+  --accent-hover: light-dark(#004d36, #7ae9bd);
+  --accent-fill: light-dark(#0a7a57, #3ddc97);
+  --accent-ink: light-dark(#ffffff, #04130d);
+  --accent-soft: light-dark(rgba(0, 105, 75, 0.1), rgba(61, 220, 151, 0.14));
+  --accent-line: light-dark(rgba(0, 105, 75, 0.38), rgba(61, 220, 151, 0.42));
+  --warm: light-dark(#8f5400, #f2c27b);
+  --warm-soft: light-dark(rgba(143, 84, 0, 0.1), rgba(242, 194, 123, 0.14));
+  --flag: light-dark(#d6342a, #e5483b);
+
+  /* Ambient background */
+  --orb-a: light-dark(rgba(0, 150, 105, 0.22), rgba(61, 220, 151, 0.2));
+  --orb-b: light-dark(rgba(40, 140, 190, 0.16), rgba(45, 150, 190, 0.17));
+  --orb-c: light-dark(rgba(230, 160, 70, 0.16), rgba(242, 194, 123, 0.09));
+
+  /* Scale */
+  --gutter: clamp(1rem, 4vw, 2rem);
+  --max: 76rem;
+  --radius-s: 0.625rem;
+  --radius-m: 1rem;
+  --radius-l: 1.75rem;
+  --ease: cubic-bezier(0.2, 0.8, 0.2, 1);
+  --blur: blur(18px) saturate(140%);
+}
+
+:root[data-theme="dark"] { color-scheme: dark; }
+:root[data-theme="light"] { color-scheme: light; }

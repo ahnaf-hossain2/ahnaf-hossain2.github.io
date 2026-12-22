@@ -5,15 +5,30 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Page not found | Ahnaf Hossain</title>
   <meta name="robots" content="noindex">
-  <meta name="color-scheme" content="light dark">
+  <meta name="color-scheme" content="dark light">
   <link rel="icon" href="/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="/assets/css/styles.css">
+  <script>
+    (function () {
+      try {
+        var t = localStorage.getItem("theme");
+        if (t === "light" || t === "dark") document.documentElement.setAttribute("data-theme", t);
+      } catch (e) {}
+    })();
+  </script>
+  <link rel="stylesheet" href="/assets/css/tokens.css">
+  <link rel="stylesheet" href="/assets/css/base.css">
+  <link rel="stylesheet" href="/assets/css/components.css">
+  <link rel="stylesheet" href="/assets/css/sections.css">
 </head>
 <body>
+  <div class="ambient" aria-hidden="true">
+    <span class="ambient__orb ambient__orb--a"></span>
+    <span class="ambient__orb ambient__orb--b"></span>
+  </div>
   <main class="container not-found">
     <h1 class="section__title">Page not found</h1>
-    <p class="section__lead not-found__text">This address doesn't match any page on the site. It may have moved or been mistyped.</p>
-    <p class="not-found__action"><a class="button button--primary" href="/">Go to the home page</a></p>
+    <p class="section__lead">This address doesn't match any page on the site. It may have moved or been mistyped.</p>
+    <p><a class="button button--primary" href="/">Go to the home page</a></p>
   </main>
 </body>
 </html>
